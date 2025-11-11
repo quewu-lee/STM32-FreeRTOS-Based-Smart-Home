@@ -1,0 +1,11 @@
+.\objects\mqttsubscribeclient.o: ..\3_Protocol\MQTTPacket\src\MQTTSubscribeClient.c
+.\objects\mqttsubscribeclient.o: ..\3_Protocol\MQTTPacket\src\MQTTPacket.h
+.\objects\mqttsubscribeclient.o: ..\3_Protocol\MQTTPacket\src\MQTTConnect.h
+.\objects\mqttsubscribeclient.o: ..\3_Protocol\MQTTPacket\src\MQTTPublish.h
+.\objects\mqttsubscribeclient.o: ..\3_Protocol\MQTTPacket\src\MQTTSubscribe.h
+.\objects\mqttsubscribeclient.o: ..\3_Protocol\MQTTPacket\src\MQTTUnsubscribe.h
+.\objects\mqttsubscribeclient.o: ..\3_Protocol\MQTTPacket\src\MQTTFormat.h
+.\objects\mqttsubscribeclient.o: ..\3_Protocol\MQTTPacket\src\StackTrace.h
+.\objects\mqttsubscribeclient.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\mqttsubscribeclient.o: ..\3_Protocol\MQTTPacket\src\MQTTPacket.h
+.\objects\mqttsubscribeclient.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h

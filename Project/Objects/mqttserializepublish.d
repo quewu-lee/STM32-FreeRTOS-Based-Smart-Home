@@ -1,0 +1,11 @@
+.\objects\mqttserializepublish.o: ..\3_Protocol\MQTTPacket\src\MQTTSerializePublish.c
+.\objects\mqttserializepublish.o: ..\3_Protocol\MQTTPacket\src\MQTTPacket.h
+.\objects\mqttserializepublish.o: ..\3_Protocol\MQTTPacket\src\MQTTConnect.h
+.\objects\mqttserializepublish.o: ..\3_Protocol\MQTTPacket\src\MQTTPublish.h
+.\objects\mqttserializepublish.o: ..\3_Protocol\MQTTPacket\src\MQTTSubscribe.h
+.\objects\mqttserializepublish.o: ..\3_Protocol\MQTTPacket\src\MQTTUnsubscribe.h
+.\objects\mqttserializepublish.o: ..\3_Protocol\MQTTPacket\src\MQTTFormat.h
+.\objects\mqttserializepublish.o: ..\3_Protocol\MQTTPacket\src\StackTrace.h
+.\objects\mqttserializepublish.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\mqttserializepublish.o: ..\3_Protocol\MQTTPacket\src\MQTTPacket.h
+.\objects\mqttserializepublish.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
